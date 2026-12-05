@@ -3,6 +3,15 @@
     <channel>
         <title>Parallel Media Encoder</title>
         <item>
+            <title>Version 1.148.03</title>
+            <sparkle:releaseNotesLink>https://marinadedduck.github.io/parallelmediaencoder-releases/release-notes/1.148.03.html</sparkle:releaseNotesLink>
+            <pubDate>Sat, 05 Dec 2026 00:21:37 -0500</pubDate>
+            <sparkle:version>73</sparkle:version>
+            <sparkle:shortVersionString>1.148.03</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.5</sparkle:minimumSystemVersion>
+            <enclosure url="https://updates.parallelmediaencoder.com/updates/ParallelMediaEncoder-1.148.03.zip" length="78484865" type="application/octet-stream" sparkle:edSignature="DUE0pGu8OtTt1zd567J7cEzyA16I6BjSDqLAghj6bGSmzcAL4J+U6w7g7LOSiqfKlT8wLjDnodwZbBl6m4iqAw=="/>
+        </item>
+        <item>
             <title>Version 1.148.02</title>
             <sparkle:releaseNotesLink>https://marinadedduck.github.io/parallelmediaencoder-releases/release-notes/1.148.02.html</sparkle:releaseNotesLink>
             <pubDate>Wed, 25 Nov 2026 16:29:23 -0500</pubDate>
